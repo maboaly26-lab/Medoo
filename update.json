@@ -2,8 +2,8 @@
   "versionCode": 1,
   "versionName": "1.0.0",
   "apkUrl": "https://github.com/maboaly26-lab/Medoo/releases/download/v1.0.0/Medoo-v1.0.0.apk",
-  "releaseNotes": "الإصدار الأول من تطبيق Medoo مع ميزة التحديث عن بُعد عبر HTTPS.",
-  "sha256": "41cdb0def4e0f0451e92a9f9d1dfd18acc6a20c76f2afd40c719a7d05fcc1816",
-  "fileSizeBytes": 12243648,
+  "releaseNotes": "الإصدار الأول من تطبيق Medoo (مضغوط بـ R8 بحجم 1.6 MB) مع ميزة التحديث عن بُعد عبر HTTPS.",
+  "sha256": "080b263ffcd24f1463087a46506610032f76f8513a93498dd6fc6d2da783f3bb",
+  "fileSizeBytes": 1580359,
   "mandatory": false
 }
