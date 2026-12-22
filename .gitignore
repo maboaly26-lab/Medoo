@@ -1,0 +1,17 @@
+# Gradle / Android Studio
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+
+# Signing secrets (KEEP BACKED UP, NEVER COMMIT)
+keystore.properties
+signing/
+*.jks
+*.keystore
+
+# Output APKs
+*.apk
